@@ -1,0 +1,17 @@
+Welcome to the TokioHotelFanAppWpf wiki!
+
+Author: Michelle Vanwettere
+Release Date: December 6th, 2020
+
+**Description and purpose of the application**
+
+This application is created for fans of the band Tokio Hotel so they have one place to go to find all the information they could want on the band.
+Users can register and log in and their information is stored in the external database linked to the application. They can also edit their information or delete their profile.
+There is a page that contains information on the band and the band members as well as a discography page that shows all of the albums, including information on release date, copies sold and record company. Every album also shows a list of songs, which includes information on the songs such as name, writer and producer. Finally the discography page also holds a music player than can play the selected songs. Currently this is only available for the Dream Machine album.
+
+
+Technologies and Design Patterns
+
+External Data Source
+
+Detailed User Info

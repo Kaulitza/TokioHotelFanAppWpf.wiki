@@ -1,8 +1,3 @@
-Welcome to the TokioHotelFanAppWpf wiki!
-
-Author: Michelle Vanwettere
-Release Date: December 6th, 2020
-
 **Description and purpose of the application**
 
 This application is created for fans of the band Tokio Hotel so they have one place to go to find all the information they could want on the band.

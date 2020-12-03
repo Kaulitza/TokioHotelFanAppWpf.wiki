@@ -1,4 +1,5 @@
 **How does the application work?**
+
 When you start the application it will take you to the log in screen. Log in if you have previously registered. If you do not have an account yet, please click on register and sign up by adding your name, email and password. Once you register, you will be taken to your user profile. This contains the information you provided and lets you edit and delete your information.
 
 From the user profile, you can navigate to the discography, the band information or the music player. The discography contains all of the information on all albums and songs released by the band. Just select the album you want information on and the songs on the album will appear. If you want information on the song, select the song. 
